@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.img1{
+    width: 600px;
+    height: 600px;
+}
+.p1{
+    font-size: 30px;
+    width: 600px;
+    height: 65px;
+    background-color: rgba(0, 0, 0,0.6);
+    line-height: 60px;
+    color: aliceblue;
+    position: relative;
+    bottom: 255px;
+}
+.p2{
+    padding-light: 20px;
+    width: 600px;
+    height: 190px;
+    background-color: antiquewhite;
+    font-size: 42px;
+    display: inline-block;
+    position: relative;
+    bottom: 255px;
+}
+section{
+    margin: 30px;
+}
+   
+
+
+
+
+
+
+/*cách*/
+
+
+
+
+
+
+.section1{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.img1{
+    width: 600px;
+    height: 600px;
+    border-radius: 10px;
+}
+button{
+    background-color: red;
+    color: aliceblue;
+    border-radius: 5px;
+    width: 150px;
+    height: 30px;
+    font-size: 15px;
+    border: 1px solid red;
+    position: relative;
+    bottom: 530px;
+    right: 570px;
+}
+.div1{
+    width: 380px;
+    height: 380px;
+    background-color: rgba(252, 243, 240,0.1);
+    border-radius: 50px;
+    position: relative;
+    bottom: 580px;
+    left: 85px;
+}
+.div2{
+    width: 380px;
+    height: 380px;
+    background-color: rgba(230, 128, 94,0.1);
+    border-radius: 50px;
+    position: relative;
+    bottom: 880px;
+    left: 200px;
+}
+
+.div4{
+    width: 400px;
+    background-color: rgba(3, 1, 1,0.0);
+    position: relative;
+    bottom: 1060px;
+    left: 40px;
+    
+}
+.div4 h3{
+color: white;
+font-size: 30px;
+padding-bottom: 10px;
+}
+.div4 p{
+    color: antiquewhite;
+    font-size: 15px;
+}
+    
+.div31{
+    background-color: red;
+    border: 1px solid red;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    font-size: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    position: relative;
+    bottom: 1245px;
+    left: 525px;
+}
+.div32{
+    border: 2px solid white;
+    color: white;
+     width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    position: relative;
+    bottom: 1220px;
+    left: 525px;
+    margin-bottom: 25px;
+}
+
+
+
+
+/*cách*/
+.section3{
+    font-family: Arial, Helvetica, sans-serif;
+}
+ .img3{
+    width: 350px;
+    height: 500px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+.div5{
+    width: 320px;
+    background-color: rgba(0, 0, 0,0.0);
+    color: blue;
+    position: relative;
+    bottom: 115px;
+    left: 20px;
+}
